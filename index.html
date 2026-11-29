@@ -22,6 +22,61 @@
   <meta name="twitter:description" content="Strategic guest posting and blogger outreach focused on relevance, quality, and long-term SEO value.">
   <meta name="twitter:image" content="https://guestanchor.com/assets/images/nabeel-khan-logo.png">
 
+    <meta name="theme-color" content="#012674">
+  <meta name="robots" content="index, follow, max-image-preview:large">  
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LEQZJZJFYJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LEQZJZJFYJ');
+  </script>
+    
+  <!-- FAQ Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is guest posting?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Guest posting is the practice of writing and publishing content on another website to build backlinks and authority." }
+      },
+      {
+        "@type": "Question",
+        "name": "What makes a good guest post opportunity?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Relevant niche, audience engagement, editorial quality, and organic traffic." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you guarantee rankings?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. We focus on quality links and relevance; rankings depend on many factors." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you evaluate publishers?",
+        "acceptedAnswer": { "@type": "Answer", "text": "We check authority, traffic, audience fit, spam signals, and editorial standards." }
+      },
+      {
+        "@type": "Question",
+        "name": "Guest posting vs niche edits?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Guest posts are new articles; niche edits are links added to existing content." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you provide content?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes, we can coordinate content creation that meets publisher standards." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you verify website quality?",
+        "acceptedAnswer": { "@type": "Answer", "text": "We use a multi-step process: niche, authority, traffic, audience, spam, and editorial fit." }
+      }
+    ]
+  }
+  </script>
   <!-- Schema for Google -->
   <script type="application/ld+json">
   {
@@ -83,6 +138,21 @@
       max-width: 1200px;
       margin: 0 auto;
       padding: 0 24px;
+    }
+
+       .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: #012674;
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      z-index: 10000;
+    }
+
+    .skip-link:focus {
+      left: 8px;
     }
 
     a {
@@ -794,6 +864,23 @@
       margin-bottom: 8px;
     }
 
+        .about-profile {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 12px;
+    }
+
+    .about-profile img {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .about-profile h2 {
+      margin-bottom: 0;
+    }
     .about-tagline {
       font-size: 1.1rem;
       color: var(--brand-green);
@@ -1638,8 +1725,8 @@
         grid-template-columns: 1fr;
       }
 
-      .contact-grid {
-        grid-template-columns: 1fr;
+            .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
       }
 
       .contact-form-container {
@@ -1968,6 +2055,8 @@
 <script src="https://www.google.com/recaptcha/api.js?render=6LdPypktAAAAABgTnjd7jnDfmx4Wx39AxPNNiURT"></script>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
   <!-- Header / Navigation -->
   <header class="site-header">
     <div class="container nav-container">
@@ -1999,7 +2088,7 @@
     </div>
   </header>
 
-  <main>
+    <main id="main-content"></main>
     <!-- HERO -->
     <section class="hero" id="home">
       <div class="container hero-grid">
@@ -2261,7 +2350,10 @@
       <div class="container">
         <div class="about-grid">
           <div class="about-text">
-            <h2>Muhammad Nabeel Khan</h2>
+                        <div class="about-profile">
+              <img src="assets/images/nabeel-khan.webp" alt="Muhammad Nabeel Khan, Guest Posting and Blogger Outreach Specialist" width="110" height="110" loading="lazy">
+              <h2>Muhammad Nabeel Khan</h2>
+            </div>
             <p class="about-tagline">Guest Posting &amp; Blogger Outreach Specialist | Link Building | Editorial &amp; Contextual Backlinks | SEO Content Writing</p>
             <p>I help SEO agencies, brands, and website owners build relevant, editorial, and contextual backlinks through strategic guest posting and blogger outreach. My approach prioritizes relevance, quality, and long-term SEO value over short-term gains.</p>
             <p>Every opportunity is evaluated for niche alignment, audience fit, editorial standards, and organic traffic potential. I believe that sustainable SEO growth comes from links that make sense — contextually and topically.</p>
